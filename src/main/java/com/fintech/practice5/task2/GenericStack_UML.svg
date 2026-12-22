@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="622pt" height="298pt"
+ viewBox="0.00 0.00 622.00 298.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 280)">
+<title>UML</title>
+<polygon fill="white" stroke="transparent" points="-18,18 -18,-280 604,-280 604,18 -18,18"/>
+<text text-anchor="middle" x="293" y="-242.8" font-family="DejaVu Sans" font-size="19.00">Структура GenericStack</text>
+<g id="node1" class="node">
+<title>List</title>
+<polygon fill="none" stroke="black" points="151,-196.5 151,-232.5 249,-232.5 249,-196.5 151,-196.5"/>
+<text text-anchor="middle" x="200" y="-211.4" font-family="DejaVu Sans" font-size="12.00">ArrayList&lt;E&gt;</text>
+</g>
+<g id="node2" class="node">
+<title>Original</title>
+<polygon fill="none" stroke="black" points="0,-7 0,-141 190,-141 190,-7 0,-7"/>
+<text text-anchor="middle" x="95" y="-126.4" font-family="DejaVu Sans" font-size="12.00">GenericStack&lt;E&gt; (образец)</text>
+<polyline fill="none" stroke="black" points="0,-118 190,-118 "/>
+<text text-anchor="start" x="9" y="-103.4" font-family="DejaVu Sans" font-size="12.00">&#45; list: ArrayList&lt;E&gt;</text>
+<polyline fill="none" stroke="black" points="0,-95 190,-95 "/>
+<text text-anchor="start" x="9" y="-80.4" font-family="DejaVu Sans" font-size="12.00">+ getSize(): int</text>
+<text text-anchor="start" x="9" y="-67.4" font-family="DejaVu Sans" font-size="12.00">+ peek(): E</text>
+<text text-anchor="start" x="9" y="-54.4" font-family="DejaVu Sans" font-size="12.00">+ push(element: E): void</text>
+<text text-anchor="start" x="9" y="-41.4" font-family="DejaVu Sans" font-size="12.00">+ pop(): E</text>
+<text text-anchor="start" x="9" y="-28.4" font-family="DejaVu Sans" font-size="12.00">+ isEmpty(): boolean</text>
+<text text-anchor="start" x="9" y="-15.4" font-family="DejaVu Sans" font-size="12.00">+ toString(): String</text>
+</g>
+<g id="edge1" class="edge">
+<title>List&#45;&gt;Original</title>
+<path fill="none" stroke="black" d="M186.91,-196.24C178.04,-184.54 165.64,-168.18 152.8,-151.25"/>
+<polygon fill="black" stroke="black" points="152.47,-150.81 145.66,-148.44 145.22,-141.25 152.04,-143.61 152.47,-150.81"/>
+<text text-anchor="middle" x="180.5" y="-169.2" font-family="DejaVu Sans" font-size="11.00">list</text>
+</g>
+<g id="node4" class="node">
+<title>Inherited</title>
+<polygon fill="none" stroke="black" points="222,-25 222,-123 388,-123 388,-25 222,-25"/>
+<text text-anchor="middle" x="305" y="-108.4" font-family="DejaVu Sans" font-size="12.00">GenericStack2&lt;E&gt;</text>
+<polyline fill="none" stroke="black" points="222,-100 388,-100 "/>
+<text text-anchor="start" x="231" y="-85.4" font-family="DejaVu Sans" font-size="12.00">+ getSize(): int</text>
+<text text-anchor="start" x="231" y="-72.4" font-family="DejaVu Sans" font-size="12.00">+ peek(): E</text>
+<text text-anchor="start" x="231" y="-59.4" font-family="DejaVu Sans" font-size="12.00">+ push(element: E): void</text>
+<text text-anchor="start" x="231" y="-46.4" font-family="DejaVu Sans" font-size="12.00">+ pop(): E</text>
+<text text-anchor="start" x="231" y="-33.4" font-family="DejaVu Sans" font-size="12.00">+ toString(): String</text>
+</g>
+<g id="edge2" class="edge">
+<title>List&#45;&gt;Inherited</title>
+<path fill="none" stroke="black" d="M219.38,-187.93C233.11,-169.83 251.95,-144.98 268.45,-123.21"/>
+<polygon fill="none" stroke="black" points="216.34,-186.16 213.09,-196.24 221.92,-190.38 216.34,-186.16"/>
+</g>
+<g id="node3" class="node">
+<title>Arr</title>
+<polygon fill="none" stroke="black" points="420,-0.5 420,-147.5 586,-147.5 586,-0.5 420,-0.5"/>
+<text text-anchor="middle" x="503" y="-132.9" font-family="DejaVu Sans" font-size="12.00">GenericStack1&lt;E&gt;</text>
+<polyline fill="none" stroke="black" points="420,-124.5 586,-124.5 "/>
+<text text-anchor="start" x="429" y="-109.9" font-family="DejaVu Sans" font-size="12.00">&#45; arr: E[]</text>
+<text text-anchor="start" x="429" y="-96.9" font-family="DejaVu Sans" font-size="12.00">&#45; size: int</text>
+<polyline fill="none" stroke="black" points="420,-88.5 586,-88.5 "/>
+<text text-anchor="start" x="429" y="-73.9" font-family="DejaVu Sans" font-size="12.00">+ getSize(): int</text>
+<text text-anchor="start" x="429" y="-60.9" font-family="DejaVu Sans" font-size="12.00">+ peek(): E</text>
+<text text-anchor="start" x="429" y="-47.9" font-family="DejaVu Sans" font-size="12.00">+ push(element: E): void</text>
+<text text-anchor="start" x="429" y="-34.9" font-family="DejaVu Sans" font-size="12.00">+ pop(): E</text>
+<text text-anchor="start" x="429" y="-21.9" font-family="DejaVu Sans" font-size="12.00">+ isEmpty(): boolean</text>
+<text text-anchor="start" x="429" y="-8.9" font-family="DejaVu Sans" font-size="12.00">+ toString(): String</text>
+</g>
+</g>
+</svg>

@@ -34,7 +34,7 @@ public class Main {
         Circle maxRadiusCircle = circles[0];
 
         for (Circle x : circles){
-            if (x.getRadius().compareTo(maxRadiusCircle.getRadius()) > 0){
+            if (x.compareTo(maxRadiusCircle) > 0){
                 maxRadiusCircle = x;
             }
         }

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="468pt" height="285pt"
+ viewBox="0.00 0.00 468.00 285.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 267)">
+<title>UML</title>
+<polygon fill="white" stroke="transparent" points="-18,18 -18,-267 450,-267 450,18 -18,18"/>
+<text text-anchor="middle" x="216" y="-229.8" font-family="DejaVu Sans" font-size="19.00">Структура MyStack</text>
+<g id="node1" class="node">
+<title>List</title>
+<polygon fill="none" stroke="black" points="151,-183.5 151,-219.5 281,-219.5 281,-183.5 151,-183.5"/>
+<text text-anchor="middle" x="216" y="-198.4" font-family="DejaVu Sans" font-size="12.00">ArrayList&lt;Object&gt;</text>
+</g>
+<g id="node2" class="node">
+<title>Composition</title>
+<polygon fill="none" stroke="black" points="0,-0.5 0,-134.5 198,-134.5 198,-0.5 0,-0.5"/>
+<text text-anchor="middle" x="99" y="-119.9" font-family="DejaVu Sans" font-size="12.00">MyStack1</text>
+<polyline fill="none" stroke="black" points="0,-111.5 198,-111.5 "/>
+<text text-anchor="start" x="9" y="-96.9" font-family="DejaVu Sans" font-size="12.00">&#45; list: ArrayList&lt;Object&gt;</text>
+<polyline fill="none" stroke="black" points="0,-88.5 198,-88.5 "/>
+<text text-anchor="start" x="9" y="-73.9" font-family="DejaVu Sans" font-size="12.00">+ isEmpty(): boolean</text>
+<text text-anchor="start" x="9" y="-60.9" font-family="DejaVu Sans" font-size="12.00">+ getSize(): int</text>
+<text text-anchor="start" x="9" y="-47.9" font-family="DejaVu Sans" font-size="12.00">+ peek(): Object</text>
+<text text-anchor="start" x="9" y="-34.9" font-family="DejaVu Sans" font-size="12.00">+ pop(): Object</text>
+<text text-anchor="start" x="9" y="-21.9" font-family="DejaVu Sans" font-size="12.00">+ push(element: Object): void</text>
+<text text-anchor="start" x="9" y="-8.9" font-family="DejaVu Sans" font-size="12.00">+ clone(): MyStack1</text>
+</g>
+<g id="edge1" class="edge">
+<title>List&#45;&gt;Composition</title>
+<path fill="none" stroke="black" d="M200.7,-183.24C191.42,-172.77 178.85,-158.59 165.73,-143.78"/>
+<polygon fill="black" stroke="black" points="165.46,-143.48 158.49,-141.65 157.5,-134.5 164.48,-136.34 165.46,-143.48"/>
+<text text-anchor="middle" x="190.5" y="-156.2" font-family="DejaVu Sans" font-size="11.00">list</text>
+</g>
+<g id="node3" class="node">
+<title>Inherited</title>
+<polygon fill="none" stroke="black" points="234,-25 234,-110 432,-110 432,-25 234,-25"/>
+<text text-anchor="middle" x="333" y="-95.4" font-family="DejaVu Sans" font-size="12.00">MyStack2</text>
+<polyline fill="none" stroke="black" points="234,-87 432,-87 "/>
+<text text-anchor="start" x="243" y="-72.4" font-family="DejaVu Sans" font-size="12.00">+ getSize(): int</text>
+<text text-anchor="start" x="243" y="-59.4" font-family="DejaVu Sans" font-size="12.00">+ peek(): Object</text>
+<text text-anchor="start" x="243" y="-46.4" font-family="DejaVu Sans" font-size="12.00">+ pop(): Object</text>
+<text text-anchor="start" x="243" y="-33.4" font-family="DejaVu Sans" font-size="12.00">+ push(element: Object): void</text>
+</g>
+<g id="edge2" class="edge">
+<title>List&#45;&gt;Inherited</title>
+<path fill="none" stroke="black" d="M238.31,-175.32C254.61,-156.94 277.08,-131.59 296.04,-110.2"/>
+<polygon fill="none" stroke="black" points="235.31,-173.44 231.3,-183.24 240.55,-178.08 235.31,-173.44"/>
+</g>
+</g>
+</svg>

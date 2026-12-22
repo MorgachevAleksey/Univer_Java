@@ -1,5 +1,6 @@
 package com.fintech.practice5.task3;
 
+import com.fintech.practice5.task1.Circle;
 import java.util.ArrayList;
 
 //Композиция
@@ -26,17 +27,19 @@ public class MyStack1 {
     }
 
     //Глубокая копия поля списка
-    //Обычный "clone" по умолчанию - создает копию списка с ссылками внутри на ТЕ ЖЕ обьекты что и в исходном - поверхностное копирование (поэтому здесь мы переопределим его работу)
-    //Глубокое копирование (то что просят в задании) - создание такого же списка с такими же но НОВЫМИ обьектами внутри
-    //Тоесть мы инциализируем НОВЫЙ обьект класса MyStack1, его поле list состоящее из НОВОГО Arraylist и заполненное такими же но НОВЫМИ обьектами (а не новыми ссылками на старые обьекты как при поерхностном копировании)
     @Override
     public MyStack1 clone(){
         MyStack1 copy = new MyStack1();
 
-        //И вот тут хитрость: наш стек на тесте работает со строками - они неизменяемы, поэтому при изменении ВСЕГДА создается именно новая строка
-        //Так формально поверхностно копирующий код становится глубоко копирующим
-        for (int i = 0; i < list.size(); i++) {
-            copy.push(list.get(i));
+        for (Object x : list){
+            if (x instanceof Circle){
+                Circle circle = (Circle) x;
+                copy.push(new Circle(circle.getRadius()));
+            } else if (x == null || x instanceof String || x instanceof Integer){
+                copy.push(x);
+            } else {
+                throw new UnsupportedOperationException("Неизвестный тип элемента");
+            }
         }
 
         return copy;

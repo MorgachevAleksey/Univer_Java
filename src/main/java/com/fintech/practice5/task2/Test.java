@@ -16,12 +16,12 @@ public class Test {
             stack2.push(line);
         }
 
-        System.out.println("Стек на массиве, в обратном :");
+        System.out.println("Стек на массиве, в обратном порядке:");
         for (int i = 0; i < 5; i++){
             System.out.println(stack1.pop());
         }
 
-        System.out.println("Стек через наследование, в обратном:");
+        System.out.println("Стек через наследование, в обратном порядке:");
         for (int i = 0; i < 5; i++){
             System.out.println(stack2.pop());
         }
